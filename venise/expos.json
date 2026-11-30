@@ -1,26 +1,6 @@
 {
- "maj": "2026-11-23",
+ "maj": "2026-11-30",
  "expos": [
-  {
-   "id": "correr-spiral-economy",
-   "t": "Spiral Economy. Charrière e Canova",
-   "m": "Museo Correr",
-   "a": "Piazza San Marco 52, 30124 Venezia",
-   "d": "2026-04-30",
-   "f": "2026-11-22",
-   "v": true,
-   "c": "Dans les salles Canova, l'artiste franco-suisse Julian Charrière dialogue avec les marbres de Canova sur le temps de la matière. Derniers jours !"
-  },
-  {
-   "id": "correr-bassiri",
-   "t": "Bizhan Bassiri. Principe. Il Nottambulo del Pensiero Magmatico",
-   "m": "Museo Correr",
-   "a": "Piazza San Marco 52, 30124 Venezia",
-   "d": "2026-02-27",
-   "f": "2026-11-22",
-   "v": true,
-   "c": "L'artiste italo-iranien réunit œuvres récentes et pièces emblématiques autour d'une « quadreria » de grands visages de l'histoire de l'art. Derniers jours !"
-  },
   {
    "id": "rezzonico-nel-segno",
    "t": "Nel segno di Venezia. La donazione Alessandro Favaretto Rubelli",
@@ -30,26 +10,6 @@
    "f": "2027-01-11",
    "v": true,
    "c": "29 dessins de maîtres vénitiens du XVIe au XVIIIe siècle, récemment donnés au cabinet des dessins des musées civiques."
-  },
-  {
-   "id": "pesaro-potenza",
-   "t": "Gianmaria Potenza. Io, Venezia. Forma, luce, materia",
-   "m": "Ca' Pesaro",
-   "a": "Santa Croce 2076, 30135 Venezia",
-   "d": "2026-10-03",
-   "f": "2026-11-22",
-   "v": true,
-   "c": "Le sculpteur et designer vénitien, actif depuis les années 1950, entre tradition vénitienne et formes contemporaines. Derniers jours !"
-  },
-  {
-   "id": "pesaro-corpus-serialis",
-   "t": "Corpus serialis. Nicolás Lamas",
-   "m": "Ca' Pesaro",
-   "a": "Santa Croce 2076, 30135 Venezia",
-   "d": "2026-09-23",
-   "f": "2026-11-22",
-   "v": true,
-   "c": "Dans la Project Room, l'artiste péruvien interroge nos systèmes de savoir et de classement. Derniers jours !"
   },
   {
    "id": "pesaro-ceschin",
@@ -102,16 +62,6 @@
    "c": "Suite de l'exposition du 12e concours national de dentelle à l'aiguille et aux fuseaux, après Palazzo Mocenigo."
   },
   {
-   "id": "fortuny-wurm",
-   "t": "Erwin Wurm. Dreamers",
-   "m": "Museo Fortuny",
-   "a": "San Marco 3958, 30124 Venezia",
-   "d": "2026-05-06",
-   "f": "2026-11-22",
-   "v": true,
-   "c": "Première grande monographie en Italie du sculpteur autrichien, entre les étoffes de Fortuny. Fermé le mardi. Derniers jours !"
-  },
-  {
    "id": "burano-merletti-autore",
    "t": "Merletti d'autore. Biennale del Merletto 2026",
    "m": "Museo del Merletto (Burano)",
@@ -150,16 +100,6 @@
    "f": "2027-03-29",
    "v": false,
    "c": "Plus de cent œuvres : quand Max Ernst, Arp ou Dorothea Tanning faisaient réaliser leurs créations en verre de Murano."
-  },
-  {
-   "id": "accademia-ikemura",
-   "t": "Leiko Ikemura. TransLucent — La forma della luce",
-   "m": "Gallerie dell'Accademia",
-   "a": "Campo della Carità, Dorsoduro 1050, 30123 Venezia",
-   "d": "2026-09-10",
-   "f": "2026-11-22",
-   "v": false,
-   "c": "Les sculptures en verre de l'artiste nippo-suisse dialoguent avec les chefs-d'œuvre de la peinture vénitienne, pour la 10e Venice Glass Week. Derniers jours !"
   },
   {
    "id": "m9-giocare-italiana",
@@ -223,14 +163,34 @@
   }
  ],
  "nouveautes": {
-  "semaine": "2026-11-23",
-  "ajoutees": [
-   "pesaro-sartorelli",
-   "pesaro-furian",
-   "pesaro-gagno",
-   "pesaro-vavarella"
-  ],
+  "semaine": "2026-11-30",
+  "ajoutees": [],
   "modifiees": [],
-  "retirees": []
+  "retirees": [
+   {
+    "t": "Spiral Economy. Charrière e Canova",
+    "m": "Museo Correr"
+   },
+   {
+    "t": "Bizhan Bassiri. Principe. Il Nottambulo del Pensiero Magmatico",
+    "m": "Museo Correr"
+   },
+   {
+    "t": "Gianmaria Potenza. Io, Venezia. Forma, luce, materia",
+    "m": "Ca' Pesaro"
+   },
+   {
+    "t": "Corpus serialis. Nicolás Lamas",
+    "m": "Ca' Pesaro"
+   },
+   {
+    "t": "Erwin Wurm. Dreamers",
+    "m": "Museo Fortuny"
+   },
+   {
+    "t": "Leiko Ikemura. TransLucent — La forma della luce",
+    "m": "Gallerie dell'Accademia"
+   }
+  ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-23",
+ "maj": "2026-11-30",
  "expos": [
   {
    "id": "eva-gonzales",
@@ -1173,16 +1173,8 @@
   }
  ],
  "nouveautes": {
-  "semaine": "2026-11-23",
-  "ajoutees": [
-   "rodin-rilke",
-   "orsay-vuillard-accrochage",
-   "shoah-simone-veil",
-   "shoah-herero-nama",
-   "shoah-billet-vert",
-   "shoah-cixous",
-   "drancy-juifs-banlieue"
-  ],
+  "semaine": "2026-11-30",
+  "ajoutees": [],
   "modifiees": [],
   "retirees": []
  }
