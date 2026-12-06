@@ -1170,11 +1170,23 @@
    "f": "2027-06-30",
    "v": false,
    "c": "De l'installation des familles juives dans la banlieue nord-est aux persécutions de la guerre. Entrée libre."
+  },
+  {
+   "id": "arts-metiers-lady-liberte",
+   "t": "Lady Liberté. De la sueur, de l'audace, du génie",
+   "m": "Musée des Arts et Métiers",
+   "a": "60 rue Réaumur, 75003 Paris",
+   "d": "2026-09-22",
+   "f": "2027-08-01",
+   "v": false,
+   "c": "Les coulisses de la construction de la statue de la Liberté, de Bartholdi et Eiffel aux artisans parisiens qui l'ont façonnée, au musée qui conserve son modèle original."
   }
  ],
  "nouveautes": {
   "semaine": "2026-11-30",
-  "ajoutees": [],
+  "ajoutees": [
+   "arts-metiers-lady-liberte"
+  ],
   "modifiees": [],
   "retirees": []
  }
