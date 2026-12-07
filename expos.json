@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-07",
  "expos": [
   {
    "id": "eva-gonzales",
@@ -952,16 +952,6 @@
    "a": "1 place de la Concorde, 75008 Paris"
   },
   {
-   "id": "mep-traore",
-   "t": "Nanténé Traoré. Pays des merveilles",
-   "m": "Maison européenne de la photographie",
-   "d": "2026-09-30",
-   "f": "2026-11-29",
-   "v": false,
-   "c": "Exposition du photographe Nanténé Traoré.",
-   "a": "5-7 rue de Fourcy, 75004 Paris"
-  },
-  {
    "id": "mep-vetement",
    "t": "Vêtement du quotidien",
    "m": "Maison européenne de la photographie",
@@ -1122,16 +1112,6 @@
    "c": "Salle 33 : des acquisitions récentes de Vuillard (peinture, pastel, arts décoratifs), en prélude à la grande exposition « Vuillard, théâtres intimes » de mars 2027."
   },
   {
-   "id": "shoah-simone-veil",
-   "t": "Simone Veil. Mes sœurs et moi",
-   "m": "Mémorial de la Shoah",
-   "a": "17 rue Geoffroy-l'Asnier, 75004 Paris",
-   "d": "2026-02-10",
-   "f": "2026-11-29",
-   "v": false,
-   "c": "Simone Veil et ses sœurs, une histoire de famille à travers la déportation et l'après-guerre. Prolongée jusqu'au 29 novembre. Entrée libre."
-  },
-  {
    "id": "shoah-herero-nama",
    "t": "Le premier génocide du XXe siècle : Herero et Nama dans le Sud-Ouest africain allemand, 1904-1908",
    "m": "Mémorial de la Shoah",
@@ -1180,14 +1160,33 @@
    "f": "2027-08-01",
    "v": false,
    "c": "Les coulisses de la construction de la statue de la Liberté, de Bartholdi et Eiffel aux artisans parisiens qui l'ont façonnée, au musée qui conserve son modèle original."
+  },
+  {
+   "id": "branly-sentiment-monde",
+   "t": "Le sentiment du monde",
+   "m": "Musée du quai Branly – Jacques Chirac",
+   "a": "37 quai Jacques Chirac, 75007 Paris",
+   "d": "2027-01-19",
+   "f": "2027-08-29",
+   "v": false,
+   "c": "Des œuvres du Centre Pompidou rapprochées de pièces des collections du quai Branly, autour des grandes expériences humaines et de leurs représentations."
   }
  ],
  "nouveautes": {
-  "semaine": "2026-11-30",
+  "semaine": "2026-12-07",
   "ajoutees": [
-   "arts-metiers-lady-liberte"
+   "branly-sentiment-monde"
   ],
   "modifiees": [],
-  "retirees": []
+  "retirees": [
+   {
+    "t": "Nanténé Traoré. Pays des merveilles",
+    "m": "Maison européenne de la photographie"
+   },
+   {
+    "t": "Simone Veil. Mes sœurs et moi",
+    "m": "Mémorial de la Shoah"
+   }
+  ]
  }
 }

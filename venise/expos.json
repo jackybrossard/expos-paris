@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-07",
  "expos": [
   {
    "id": "rezzonico-nel-segno",
@@ -112,16 +112,6 @@
    "c": "L'histoire et la société italiennes du XXe siècle racontées par les jouets : poupées, Pinocchio en bois, jeux de cartes…"
   },
   {
-   "id": "m9-io-esisto",
-   "t": "Io esisto. Il racconto degli orfani e delle orfane di femminicidio",
-   "m": "M9 – Museo del '900 (Mestre)",
-   "a": "Via Giovanni Pascoli 11, 30171 Mestre",
-   "d": "2026-11-18",
-   "f": "2026-11-29",
-   "v": false,
-   "c": "Le récit photographique de Stefania Prandi : les témoignages de cinq orphelins de féminicide et des familles qui les accueillent. Espace M9 Radici."
-  },
-  {
    "id": "pesaro-sartorelli",
    "t": "Omaggio a Guido Sartorelli",
    "m": "Ca' Pesaro",
@@ -160,36 +150,39 @@
    "f": "2027-01-31",
    "v": true,
    "c": "Second rendez-vous vidéo de la Project Room du rez-de-chaussée (cycle « Polifonie Italiane »)."
+  },
+  {
+   "id": "fortuny-creta-minoica",
+   "t": "La « modernità minoica » di Creta",
+   "m": "Museo Fortuny",
+   "a": "San Marco 3958, 30124 Venezia",
+   "d": "2026-12-01",
+   "f": "2027-01-19",
+   "v": true,
+   "c": "Au deuxième étage, l'art de la Crète antique dialogue avec les créations de Mariano Fortuny, dont les robes Delphos et les châles Knossos."
+  },
+  {
+   "id": "m9-players",
+   "t": "PLAYERS. Giochi, videogiochi, cultura e società",
+   "m": "M9 – Museo del '900 (Mestre)",
+   "a": "Via Giovanni Pascoli 11, 30171 Mestre",
+   "d": "2026-10-14",
+   "f": "2027-02-14",
+   "v": false,
+   "c": "Au troisième étage, l'histoire du jeu vidéo comme phénomène culturel, de Pong et Super Mario jusqu'à la PlayStation 5."
   }
  ],
  "nouveautes": {
-  "semaine": "2026-11-30",
-  "ajoutees": [],
+  "semaine": "2026-12-07",
+  "ajoutees": [
+   "fortuny-creta-minoica",
+   "m9-players"
+  ],
   "modifiees": [],
   "retirees": [
    {
-    "t": "Spiral Economy. Charrière e Canova",
-    "m": "Museo Correr"
-   },
-   {
-    "t": "Bizhan Bassiri. Principe. Il Nottambulo del Pensiero Magmatico",
-    "m": "Museo Correr"
-   },
-   {
-    "t": "Gianmaria Potenza. Io, Venezia. Forma, luce, materia",
-    "m": "Ca' Pesaro"
-   },
-   {
-    "t": "Corpus serialis. Nicolás Lamas",
-    "m": "Ca' Pesaro"
-   },
-   {
-    "t": "Erwin Wurm. Dreamers",
-    "m": "Museo Fortuny"
-   },
-   {
-    "t": "Leiko Ikemura. TransLucent — La forma della luce",
-    "m": "Gallerie dell'Accademia"
+    "t": "Io esisto. Il racconto degli orfani e delle orfane di femminicidio",
+    "m": "M9 – Museo del '900 (Mestre)"
    }
   ]
  }
