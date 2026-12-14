@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-14",
  "expos": [
   {
    "id": "rezzonico-nel-segno",
@@ -173,17 +173,9 @@
   }
  ],
  "nouveautes": {
-  "semaine": "2026-12-07",
-  "ajoutees": [
-   "fortuny-creta-minoica",
-   "m9-players"
-  ],
+  "semaine": "2026-12-14",
+  "ajoutees": [],
   "modifiees": [],
-  "retirees": [
-   {
-    "t": "Io esisto. Il racconto degli orfani e delle orfane di femminicidio",
-    "m": "M9 – Museo del '900 (Mestre)"
-   }
-  ]
+  "retirees": []
  }
 }

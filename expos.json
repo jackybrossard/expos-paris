@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-14",
  "expos": [
   {
    "id": "eva-gonzales",
@@ -702,16 +702,6 @@
    "a": "Rue de Rivoli, 75001 Paris"
   },
   {
-   "id": "louvre-affinites",
-   "t": "Affinités. Les merveilles des arts de l'Islam aux Objets d'art",
-   "m": "Musée du Louvre",
-   "d": "2026-06-24",
-   "f": "2026-12-06",
-   "v": false,
-   "c": "Des chefs-d'œuvre des arts de l'Islam présentés dans les salles des Objets d'art, aile Richelieu.",
-   "a": "Rue de Rivoli, 75001 Paris"
-  },
-  {
    "id": "louvre-donation-lacoste",
    "t": "La donation Michel Lacoste au musée du Louvre. Orfèvrerie française de Mangot à Puiforcat",
    "m": "Musée du Louvre",
@@ -1170,22 +1160,50 @@
    "f": "2027-08-29",
    "v": false,
    "c": "Des œuvres du Centre Pompidou rapprochées de pièces des collections du quai Branly, autour des grandes expériences humaines et de leurs représentations."
+  },
+  {
+   "id": "louvre-objet",
+   "t": "L'objet",
+   "m": "Musée du Louvre",
+   "a": "Rue de Rivoli, 75001 Paris",
+   "d": "2027-02-17",
+   "f": "2027-08-30",
+   "v": false,
+   "c": "Environ 150 œuvres du Centre Pompidou (XXe-XXIe siècles) installées dans les salles des Objets d'art (Richelieu, 1er étage), en dialogue avec les collections du Louvre."
+  },
+  {
+   "id": "jacquemart-vallotton",
+   "t": "Vallotton. La comédie humaine",
+   "m": "Musée Jacquemart-André",
+   "a": "158 boulevard Haussmann, 75008 Paris",
+   "d": "2027-02-26",
+   "f": "2027-08-01",
+   "v": false,
+   "c": "Une soixantaine de peintures, gravures et illustrations de Félix Vallotton, observateur ironique des rapports humains, en écho à Balzac."
+  },
+  {
+   "id": "crypte-profondeurs-temps",
+   "t": "Habiter les profondeurs du temps",
+   "m": "Crypte archéologique de l'île de la Cité",
+   "a": "7 place Jean-Paul II, Parvis Notre-Dame, 75004 Paris",
+   "d": "2027-02-05",
+   "f": "2028-01-02",
+   "v": true,
+   "c": "Les œuvres de 23 artistes contemporains dialoguent avec les vestiges archéologiques de la Crypte, sous le parvis de Notre-Dame."
   }
  ],
  "nouveautes": {
-  "semaine": "2026-12-07",
+  "semaine": "2026-12-14",
   "ajoutees": [
-   "branly-sentiment-monde"
+   "louvre-objet",
+   "jacquemart-vallotton",
+   "crypte-profondeurs-temps"
   ],
   "modifiees": [],
   "retirees": [
    {
-    "t": "Nanténé Traoré. Pays des merveilles",
-    "m": "Maison européenne de la photographie"
-   },
-   {
-    "t": "Simone Veil. Mes sœurs et moi",
-    "m": "Mémorial de la Shoah"
+    "t": "Affinités. Les merveilles des arts de l'Islam aux Objets d'art",
+    "m": "Musée du Louvre"
    }
   ]
  }
