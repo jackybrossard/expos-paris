@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-21",
  "expos": [
   {
    "id": "rezzonico-nel-segno",
@@ -122,16 +122,6 @@
    "c": "Hommage à l'artiste vénitien Guido Sartorelli, salle 6 au premier étage."
   },
   {
-   "id": "pesaro-furian",
-   "t": "Valentina Furian. 55",
-   "m": "Ca' Pesaro",
-   "a": "Santa Croce 2076, 30135 Venezia",
-   "d": "2026-11-26",
-   "f": "2026-12-13",
-   "v": true,
-   "c": "Œuvre vidéo présentée dans la Project Room du rez-de-chaussée, dans le cycle « Polifonie Italiane »."
-  },
-  {
    "id": "pesaro-gagno",
    "t": "Omaggio a Silvio Gagno",
    "m": "Ca' Pesaro",
@@ -173,9 +163,14 @@
   }
  ],
  "nouveautes": {
-  "semaine": "2026-12-14",
+  "semaine": "2026-12-21",
   "ajoutees": [],
   "modifiees": [],
-  "retirees": []
+  "retirees": [
+   {
+    "t": "Valentina Furian. 55",
+    "m": "Ca' Pesaro"
+   }
+  ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-21",
  "expos": [
   {
    "id": "eva-gonzales",
@@ -100,16 +100,6 @@
    "v": true,
    "c": "Le vêtement d'artiste comme mise en scène de soi, de la fin du XIXe au milieu du XXe siècle.",
    "a": "18 rue Antoine Bourdelle, 75015 Paris"
-  },
-  {
-   "id": "hugo-architecture",
-   "t": "Hugo et l'architecture. De la pierre à la plume",
-   "m": "Maison de Victor Hugo",
-   "d": "2026-06-11",
-   "f": "2026-12-13",
-   "v": true,
-   "c": "Les dessins de Victor Hugo nourris de cathédrales et de vieilles pierres, place des Vosges.",
-   "a": "6 place des Vosges, 75004 Paris"
   },
   {
    "id": "robert-capa",
@@ -1190,20 +1180,50 @@
    "f": "2028-01-02",
    "v": true,
    "c": "Les œuvres de 23 artistes contemporains dialoguent avec les vestiges archéologiques de la Crypte, sous le parvis de Notre-Dame."
+  },
+  {
+   "id": "guimet-paravent-japonais",
+   "t": "Plier, déplier. Cacher, célébrer. L'art du paravent japonais",
+   "m": "Musée Guimet",
+   "a": "6 place d'Iéna, 75116 Paris",
+   "d": "2027-03-10",
+   "f": "2027-07-05",
+   "v": false,
+   "c": "Scènes de batailles, jardins fleuris, vie quotidienne : l'iconographie et les secrets de fabrication du paravent japonais, dans la rotonde du 2e étage."
+  },
+  {
+   "id": "orsay-histoires-familles",
+   "t": "Histoires de familles",
+   "m": "Musée d'Orsay",
+   "a": "Esplanade Valéry Giscard d'Estaing, 75007 Paris",
+   "d": "2027-03-16",
+   "f": "2027-07-18",
+   "v": false,
+   "c": "Peintures, sculptures, photos et films des collections d'Orsay sur les façons de « faire famille » en France entre 1848 et 1914, de Degas à Bonnard."
+  },
+  {
+   "id": "gp-gilles-caron",
+   "t": "Gilles Caron. J'ai voulu voir",
+   "m": "Grand Palais",
+   "a": "Avenue du Général Eisenhower, 75008 Paris",
+   "d": "2027-03-16",
+   "f": "2027-07-24",
+   "v": false,
+   "c": "Environ 150 tirages et des archives du photojournaliste disparu au Cambodge en 1970, racontés à travers sa propre voix."
   }
  ],
  "nouveautes": {
-  "semaine": "2026-12-14",
+  "semaine": "2026-12-21",
   "ajoutees": [
-   "louvre-objet",
-   "jacquemart-vallotton",
-   "crypte-profondeurs-temps"
+   "guimet-paravent-japonais",
+   "orsay-histoires-familles",
+   "gp-gilles-caron"
   ],
   "modifiees": [],
   "retirees": [
    {
-    "t": "Affinités. Les merveilles des arts de l'Islam aux Objets d'art",
-    "m": "Musée du Louvre"
+    "t": "Hugo et l'architecture. De la pierre à la plume",
+    "m": "Maison de Victor Hugo"
    }
   ]
  }
