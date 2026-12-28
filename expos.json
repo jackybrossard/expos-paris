@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21",
+ "maj": "2026-12-28",
  "expos": [
   {
    "id": "eva-gonzales",
@@ -100,16 +100,6 @@
    "v": true,
    "c": "Le vêtement d'artiste comme mise en scène de soi, de la fin du XIXe au milieu du XXe siècle.",
    "a": "18 rue Antoine Bourdelle, 75015 Paris"
-  },
-  {
-   "id": "robert-capa",
-   "t": "Robert Capa. Photographe de guerre",
-   "m": "Musée de la Libération de Paris",
-   "d": "2026-02-18",
-   "f": "2026-12-20",
-   "v": true,
-   "c": "Le regard du plus célèbre des photoreporters de guerre. Dernières semaines.",
-   "a": "4 avenue du Colonel Henri Rol-Tanguy, 75014 Paris"
   },
   {
    "id": "nadar-catacombes",
@@ -702,16 +692,6 @@
    "a": "Rue de Rivoli, 75001 Paris"
   },
   {
-   "id": "louvre-hotes",
-   "t": "Les Hôtes du Louvre. Kader Attia et Elizabeth Peyton",
-   "m": "Musée du Louvre",
-   "d": "2026-09-24",
-   "f": "2026-12-14",
-   "v": false,
-   "c": "Kader Attia et Elizabeth Peyton invités au musée, salle de la Chapelle.",
-   "a": "Rue de Rivoli, 75001 Paris"
-  },
-  {
    "id": "orangerie-vija-celmins",
    "t": "Vija Celmins. Contrepoint contemporain",
    "m": "Musée de l'Orangerie",
@@ -1042,16 +1022,6 @@
    "a": "34 boulevard de Vaugirard, 75015 Paris"
   },
   {
-   "id": "conciergerie-vagues",
-   "t": "La naissance des vagues",
-   "m": "Conciergerie",
-   "d": "2026-11-04",
-   "f": "2026-12-20",
-   "v": false,
-   "c": "Création d'Émilie Faïf et Nicolas André présentée à la Conciergerie.",
-   "a": "2 boulevard du Palais, 75001 Paris"
-  },
-  {
    "id": "laurencin-luxembourg",
    "t": "Marie Laurencin",
    "m": "Musée du Luxembourg",
@@ -1210,20 +1180,36 @@
    "f": "2027-07-24",
    "v": false,
    "c": "Environ 150 tirages et des archives du photojournaliste disparu au Cambodge en 1970, racontés à travers sa propre voix."
+  },
+  {
+   "id": "gp-duchamp",
+   "t": "Marcel Duchamp. Portrait possible",
+   "m": "Grand Palais",
+   "a": "Avenue du Général Eisenhower, 75008 Paris",
+   "d": "2027-03-23",
+   "f": "2027-08-01",
+   "v": false,
+   "c": "Grande rétrospective Marcel Duchamp, coproduite avec le Centre Pompidou pour ses 50 ans."
   }
  ],
  "nouveautes": {
-  "semaine": "2026-12-21",
+  "semaine": "2026-12-28",
   "ajoutees": [
-   "guimet-paravent-japonais",
-   "orsay-histoires-familles",
-   "gp-gilles-caron"
+   "gp-duchamp"
   ],
   "modifiees": [],
   "retirees": [
    {
-    "t": "Hugo et l'architecture. De la pierre à la plume",
-    "m": "Maison de Victor Hugo"
+    "t": "Robert Capa. Photographe de guerre",
+    "m": "Musée de la Libération de Paris"
+   },
+   {
+    "t": "Les Hôtes du Louvre. Kader Attia et Elizabeth Peyton",
+    "m": "Musée du Louvre"
+   },
+   {
+    "t": "La naissance des vagues",
+    "m": "Conciergerie"
    }
   ]
  }

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21",
+ "maj": "2026-12-28",
  "expos": [
   {
    "id": "rezzonico-nel-segno",
@@ -160,17 +160,35 @@
    "f": "2027-02-14",
    "v": false,
    "c": "Au troisième étage, l'histoire du jeu vidéo comme phénomène culturel, de Pong et Super Mario jusqu'à la PlayStation 5."
+  },
+  {
+   "id": "m9-collodi-pinocchio",
+   "t": "Carlo Collodi: tra penna, politica e « bugie » che dicono la verità. Pinocchio e gli altri personaggi",
+   "m": "M9 – Museo del '900 (Mestre)",
+   "a": "Via Giovanni Pascoli 11, 30171 Mestre",
+   "d": "2026-11-20",
+   "f": "2027-02-14",
+   "v": false,
+   "c": "Collodi et Pinocchio, miroirs de leur temps : les espoirs du Risorgimento et les contradictions de l'Italie unifiée."
+  },
+  {
+   "id": "pesaro-de-angelis-testa",
+   "t": "La donazione Gemma De Angelis Testa. Il nuovo allestimento",
+   "m": "Ca' Pesaro",
+   "a": "Santa Croce 2076, 30135 Venezia",
+   "d": "2026-12-18",
+   "f": "2027-03-21",
+   "v": true,
+   "c": "Nouvelle présentation de la donation d'art contemporain de la collectionneuse Gemma De Angelis Testa."
   }
  ],
  "nouveautes": {
-  "semaine": "2026-12-21",
-  "ajoutees": [],
+  "semaine": "2026-12-28",
+  "ajoutees": [
+   "m9-collodi-pinocchio",
+   "pesaro-de-angelis-testa"
+  ],
   "modifiees": [],
-  "retirees": [
-   {
-    "t": "Valentina Furian. 55",
-    "m": "Ca' Pesaro"
-   }
-  ]
+  "retirees": []
  }
 }
