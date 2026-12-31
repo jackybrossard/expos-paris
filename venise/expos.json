@@ -180,13 +180,24 @@
    "f": "2027-03-21",
    "v": true,
    "c": "Nouvelle présentation de la donation d'art contemporain de la collectionneuse Gemma De Angelis Testa."
+  },
+  {
+   "id": "blm-infinito-veneziano",
+   "t": "Infinito veneziano. Da Canaletto e Guardi a Vedova e oltre",
+   "m": "Fondazione Bevilacqua La Masa",
+   "a": "San Marco 71/C, 30124 Venezia",
+   "d": "2026-12-05",
+   "f": "2027-02-07",
+   "v": false,
+   "c": "Trois siècles de peinture vénitienne, des grandes vedute du XVIIIe siècle aux recherches contemporaines sur l'espace et la lumière. Ouvert du jeudi au dimanche, 12h-17h30."
   }
  ],
  "nouveautes": {
   "semaine": "2026-12-28",
   "ajoutees": [
    "m9-collodi-pinocchio",
-   "pesaro-de-angelis-testa"
+   "pesaro-de-angelis-testa",
+   "blm-infinito-veneziano"
   ],
   "modifiees": [],
   "retirees": []
